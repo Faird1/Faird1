@@ -1,0 +1,177 @@
+{
+ "key": "fb495451",
+ "stars": 0,
+ "contributions": 21,
+ "repos": 4,
+ "followers": 1,
+ "languages": [
+  [
+   "Rust",
+   1329104
+  ],
+  [
+   "TypeScript",
+   807825
+  ],
+  [
+   "Python",
+   582158
+  ],
+  [
+   "CSS",
+   368485
+  ],
+  [
+   "HTML",
+   1274
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 17,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 3
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "Faird1",
+   "url": "https://github.com/Faird1/Faird1",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "RS-Manager",
+   "url": "https://github.com/Faird1/RS-Manager",
+   "text": "Dual-pane file manager and Android APK engineering toolkit built with Rust, Tauri v2, and Material Design 3.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "debian-blossom",
+   "url": "https://github.com/Faird1/debian-blossom",
+   "text": "Clean minimal Debian Bookworm ARM64 image builder for Xiaomi Redmi 9A / 9C family (blossom/dandelion/angelican, MT6762/MT6765)",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "kernel_xiaomi_blossom_linux",
+   "url": "https://github.com/Faird1/kernel_xiaomi_blossom_linux",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  }
+ ]
+}
